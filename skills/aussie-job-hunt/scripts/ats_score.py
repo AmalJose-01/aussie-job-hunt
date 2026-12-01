@@ -121,7 +121,7 @@ click contact enquiries confidential policy policies""".split())
 # Action verbs that open bullet points ("Develop ...", "Administer ..."). Dropped from the start of a keyword.
 VERBS = set("""achieve administer analyse analyze apply assess assist attend build collaborate complete conduct coordinate create
 deliver deploy design develop document drive educate engage establish evaluate execute facilitate follow identify implement improve
-lead liaise maintain manage monitor own perform plan prepare prioritise prioritize promote recognise recognize report research
+know lead liaise maintain manage monitor own perform plan prepare prioritise prioritize promote recognise recognize report research
 respond review run schedule set share solve supervise train troubleshoot undertake update write""".split())
 PLACES = set("""australia australian vic victoria nsw qld wa sa tas act nt melbourne sydney brisbane perth adelaide hobart canberra
 darwin ballarat bendigo geelong regional metro remote hybrid onsite cbd""".split())
